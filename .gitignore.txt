@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+
+# Logs e Relatórios de Teste
+npm-debug.log*
+coverage/
+.jest/
+
+# Configurações de IDE
+.vscode/
+.idea/
+
+# Sistema Operacional
+.DS_Store
+thumbs.db
